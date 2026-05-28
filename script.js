@@ -1,11 +1,17 @@
 let popupform = document.querySelector("#popupForm");
-let joinbtn = document.querySelector("#joinbtn");
+let joinbtns = document.querySelectorAll(".joinbtn");
 let closebtn = document.querySelector("#closeBtn");
 let form = document.querySelector("#form");
 
 
-joinbtn.addEventListener("click",()=>{
-    popupform.style.display = "flex";
+joinbtns.forEach((button)=>{
+
+    button.addEventListener("click", ()=>{
+
+        popupForm.style.display = "flex";
+
+    });
+
 });
 
 closebtn.addEventListener("click",()=>{
